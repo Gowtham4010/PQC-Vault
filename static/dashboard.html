@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PQC-Vault | Dashboard</title>
+<link rel="stylesheet" href="/static/dashboard.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h2>PQC<span>-Vault</span></h2>
+        <div class="status">
+            <span class="status-dot"></span>
+            Ethereum Analytics
+        </div>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="dashboard-heading">
+            <p class="tagline">BLOCKCHAIN ANALYTICS</p>
+            <h1>Wallet <span>Dashboard</span></h1>
+            <p class="description">
+                Analyze Ethereum wallet activity using AI-powered analytics.
+            </p>
+        </section>
+
+        <section class="wallet-search">
+            <h2>Analyze Ethereum Wallet</h2>
+            <p>Enter a public Ethereum wallet address.</p>
+
+            <div class="wallet-input">
+                <input
+                    type="text"
+                    id="walletAddress"
+                    placeholder="0x... Enter public wallet address"
+                >
+                <button onclick="analyzeWallet()">
+                    Analyze Wallet
+                </button>
+            </div>
+
+            <p id="wallet-message"></p>
+        </section>
+
+        <section class="analytics-grid">
+
+            <div class="analytics-card">
+                <h3>ETH Balance</h3>
+                <h2 id="ethBalance">-- ETH</h2>
+                <p>Current wallet balance</p>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Estimated INR Value</h3>
+                <h2 id="inrBalance">₹ --</h2>
+                <p>Indicative conversion</p>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Transactions</h3>
+                <h2 id="transactionCount">--</h2>
+                <p>Retrieved transaction records</p>
+            </div>
+
+            <div class="analytics-card">
+                <h3>AI Risk Analysis</h3>
+                <h2 id="riskStatus">Not Analyzed</h2>
+                <p>Machine learning assessment</p>
+            </div>
+
+        </section>
+
+        <section class="transaction-section">
+            <h2>Recent Wallet Activity</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Transaction Hash</th>
+                            <th>Direction</th>
+                            <th>ETH Amount</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="transactionTable">
+                        <tr>
+                            <td colspan="4">
+                                Enter a public wallet address to view activity.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <p class="disclaimer">
+            Educational analytics only. This application is read-only
+            and does not request private keys or send transactions.
+            AI results are not a guarantee of transaction safety.
+        </p>
+
+    </main>
+
+    <footer>
+        PQC-Vault | Ethereum Wallet Analytics
+    </footer>
+
+    <script src="/static/dashboard.js"></script>
+
+</body>
+</html>

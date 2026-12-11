@@ -1,0 +1,129 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #080d1b, #101b35, #10102b);
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    width: 100%;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.navbar h2 {
+    font-size: 27px;
+    letter-spacing: 1px;
+}
+
+.navbar h2 span {
+    color: #55c8ff;
+}
+
+.status {
+    font-size: 13px;
+    color: #a9b8d0;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #35e69a;
+    box-shadow: 0 0 12px #35e69a;
+}
+
+.hero {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.tagline {
+    color: #55c8ff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 66px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #55c8ff, #9b8cff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.description {
+    max-width: 680px;
+    color: #a9b8d0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #258bff, #765cff);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+button.secondary {
+    background: transparent;
+    border: 1px solid #596c91;
+}
+
+#connection-message {
+    margin-top: 25px;
+    color: #35e69a;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #71819d;
+    font-size: 13px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
